@@ -49,7 +49,7 @@ Documentation = "https://github.com/hl7pt/hl7v2validator-hl7pt/blob/main/README.
 dev = [
     "pytest>=7.0.0",
     "pytest-cov>=3.0.0",
-    "black>=22.0.0",
+    "black>=26.3.1",
     "flake8>=4.0.0",
     "mypy>=0.950",
 ]
