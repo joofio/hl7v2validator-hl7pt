@@ -47,7 +47,7 @@ Documentation = "https://github.com/hl7pt/hl7v2validator-hl7pt/blob/main/README.
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.0.0",
+    "pytest>=9.0.3",
     "pytest-cov>=3.0.0",
     "black>=22.0.0",
     "flake8>=4.0.0",
